@@ -6,10 +6,10 @@ Python・SQLを用いたデータ分析・業務自動化についての学習�
 > 学習用リポジトリのため、正式なポートフォリオは別リポジトリにて作成しております。
 
 ## 現在公開中のポートフォリオ
-[月次売上Excelシート集計ツール(Python)](https://github.com/ay202602/python-monthly-sales-automation)
-[在庫管理アプリ（Python）](https://github.com/ay202602/python-inventory-order-automation)
-[請求書作成マクロ(VBA)](https://github.com/ay202602/vba-invoice-system-automation)
-[店舗別売上集計マクロ(VBA)](https://github.com/ay202602/vba-store-summary-automation)
+- [月次売上Excelシート集計ツール(Python)](https://github.com/ay202602/python-monthly-sales-automation)
+- [在庫管理アプリ（Python）](https://github.com/ay202602/python-inventory-order-automation)
+- [請求書作成マクロ(VBA)](https://github.com/ay202602/vba-invoice-system-automation)
+- [店舗別売上集計マクロ(VBA)](https://github.com/ay202602/vba-store-summary-automation)
 
 ## 学習中の分野
 ### Python
